@@ -1,6 +1,18 @@
 {
     "custom_nodes": [
         {
+            "author": "ainghhh",
+            "title": "Gallery4ComfyUI",
+            "reference": "https://github.com/ainghhh/Gallery-for-ComfyUI",
+            "files": [
+                "https://github.com/ainghhh/Gallery-for-ComfyUI"
+            ],
+            "install_type": "git-clone",
+            "description": "Dual-source image gallery for ComfyUI: browse/search/filter ComfyUI & SD WebUI outputs with advanced tag search and favorites. (Description by CC)",
+            "pip": [],
+            "nick": "Gallery4ComfyUI"
+        },
+        {
             "author": "Carasibana",
             "title": "ComfyUI-SimpleFloatSlider",
             "reference": "https://github.com/Carasibana/ComfyUI-SimplayboyleFloatSlider",
